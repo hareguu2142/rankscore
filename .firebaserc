@@ -1,0 +1,15 @@
+{
+  "projects": {
+    "default": "smartphone-record"
+  },
+  "targets": {
+    "smartphone-record": {
+      "hosting": {
+        "scorerank": [
+          "scorerank"
+        ]
+      }
+    }
+  },
+  "etags": {}
+}

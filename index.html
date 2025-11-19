@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Game Answer Submission</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+  </head>
+  <body>
+    <div id="app">
+      <div class="left-panel">
+        <div class="card">
+          <h1>Submit Answer</h1>
+          <form id="submission-form">
+            <div class="form-group">
+              <label for="student-id">Student Number</label>
+              <input type="text" id="student-id" placeholder="e.g. 2519" required>
+            </div>
+            <div class="form-group">
+              <label for="student-name">Name</label>
+              <input type="text" id="student-name" placeholder="e.g. Kim Young-chan" required>
+            </div>
+            <div class="form-group">
+              <label for="answer-code">Answer Code</label>
+              <input type="text" id="answer-code" placeholder="Enter the secret code" required autocomplete="off">
+            </div>
+            <button type="submit" id="submit-btn">Submit</button>
+          </form>
+          <div id="status-message"></div>
+        </div>
+      </div>
+
+      <div class="right-panel">
+        <div class="card">
+          <h2>Live Ranking</h2>
+          <div class="ranking-container">
+            <ul id="ranking-list" class="ranking-list">
+              <!-- Ranking items will be populated here -->
+              <li class="ranking-item" style="justify-content: center; color: var(--text-secondary);">Loading...</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>
